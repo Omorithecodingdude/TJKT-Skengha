@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TJKT — Teknik Jaringan Komputer dan Telekomunikasi</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#020818',
+              900: '#050f2b',
+              800: '#091433',
+              700: '#0d1e4a',
+            },
+            cyan: {
+              electric: '#00f5ff',
+              glow: '#00c8d7',
+              dim: '#006a73',
+            },
+            amber: {
+              accent: '#ffb800',
+            }
+          },
+          fontFamily: {
+            display: ['"Bebas Neue"', 'cursive'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+            body: ['"DM Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=JetBrains+Mono:wght@400;700&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-navy-950 text-white font-body overflow-x-hidden">
+
+  <!-- Noise overlay -->
+  <div class="noise-overlay"></div>
+
+  <!-- Grid background -->
+  <div class="grid-bg"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="fixed top-0 w-full z-50 nav-blur">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-4">
+
+  <div class="logo-placeholder-nav">
+    <img src="SMK.jpeg" alt="Logo SMKN 3 Banjarmasin">
+  </div>
+
+  <div class="logo-placeholder-nav">
+    <img src="TJKT.jpeg" alt="Logo Jurusan TJKT">
+  </div>
+
+  <div>
+    <div class="font-display text-lg tracking-widest text-cyan-electric">
+      SMKN 3 Banjarmasin
+    </div>
+    <div class="text-[10px] font-mono text-gray-400 tracking-widest uppercase">
+      Teknik Jaringan Komputer & Telekomunikasi
+    </div>
+  </div>
+
+</div>
+      <ul class="hidden md:flex items-center gap-8">
+        <li><a href="#pengertian" class="nav-link">Tentang</a></li>
+        <li><a href="#mapel" class="nav-link">Mata Pelajaran</a></li>
+        <li><a href="#peluang" class="nav-link">Peluang Kerja</a></li>
+        <li><a href="#tantangan" class="nav-link">Tantangan</a></li>
+        <li><a href="#funfact" class="nav-link">Fun Fact</a></li>
+      </ul>
+      <button class="cta-pill font-mono text-xs">
+        <span class="text-cyan-electric">// MULAI BELAJAR</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero" class="min-h-screen flex items-center relative pt-20">
+    <div class="scan-line"></div>
+    <div class="max-w-7xl mx-auto px-6 py-24 w-full">
+
+      <div class="hero-tag font-mono text-xs text-cyan-electric mb-6 opacity-0 animate-fade-up" style="animation-delay:0.2s">
+        <span class="mr-2">▶</span> SMK / JURUSAN UNGGULAN / TEKNOLOGI
+      </div>
+
+<div class="flex gap-6 items-center mb-10 opacity-0 animate-fade-up"
+     style="animation-delay:0.3s">
+
+  <div class="logo-placeholder">
+    <img src="SMK.jpeg" alt="Logo SMKN 3 Banjarmasin">
+  </div>
+
+  <div class="logo-placeholder">
+    <img src="TJKT.jpeg" alt="Logo Jurusan TJKT">
+  </div>
+</div>
+      <h1 class="font-display text-hero leading-none mb-6 opacity-0 animate-fade-up" style="animation-delay:0.4s">
+        <span class="block text-white">TEKNIK</span>
+        <span class="block text-cyan-electric glow-text">JARINGAN</span>
+        <span class="block text-white">KOMPUTER &</span>
+        <span class="block text-outline">TELEKOMUNIKASI</span>
+      </h1>
+
+      <div class="max-w-lg opacity-0 animate-fade-up" style="animation-delay:0.6s">
+        <p class="text-gray-400 text-base leading-relaxed mb-8">
+          Jurusan yang mencetak <span class="text-white font-medium">insinyur digital</span> masa depan — 
+          menguasai jaringan, server, keamanan siber, dan infrastruktur telekomunikasi.
+        </p>
+        <div class="flex gap-4 flex-wrap">
+          <a href="#pengertian" class="btn-primary">Explore Jurusan</a>
+          <a href="#peluang" class="btn-secondary">Peluang Karir →</a>
+        </div>
+      </div>
+
+      <!-- Stats floating -->
+      <div class="stats-row opacity-0 animate-fade-up" style="animation-delay:0.9s">
+        <div class="stat-card">
+          <span class="stat-num font-display text-cyan-electric">3+</span>
+          <span class="stat-label font-mono text-xs">Tahun Belajar</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num font-display text-amber-accent">8</span>
+          <span class="stat-label font-mono text-xs">Mata Pelajaran Produktif</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num font-display text-cyan-electric">∞</span>
+          <span class="stat-label font-mono text-xs">Peluang Karir</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Decorative circuit lines -->
+    <div class="circuit-deco right-0 top-1/4 hidden lg:block">
+      <svg width="380" height="480" viewBox="0 0 380 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M380 0 L200 0 L200 80 L100 80 L100 160 L20 160 L20 240" stroke="#00f5ff" stroke-width="1.5" stroke-dasharray="6 4" opacity="0.3"/>
+        <path d="M380 100 L280 100 L280 200 L180 200 L180 300 L80 300" stroke="#00f5ff" stroke-width="1" stroke-dasharray="4 6" opacity="0.15"/>
+        <circle cx="200" cy="80" r="5" fill="#00f5ff" opacity="0.6"/>
+        <circle cx="100" cy="160" r="5" fill="#00f5ff" opacity="0.6"/>
+        <circle cx="20" cy="240" r="8" fill="#00f5ff" opacity="0.4"/>
+        <circle cx="280" cy="200" r="4" fill="#ffb800" opacity="0.5"/>
+        <circle cx="180" cy="300" r="4" fill="#ffb800" opacity="0.5"/>
+        <!-- Floating squares -->
+        <rect x="340" y="200" width="20" height="20" stroke="#00f5ff" stroke-width="1" opacity="0.2" transform="rotate(15 340 200)"/>
+        <rect x="60" y="360" width="14" height="14" stroke="#ffb800" stroke-width="1" opacity="0.3" transform="rotate(-10 60 360)"/>
+        <rect x="240" y="380" width="30" height="30" stroke="#00f5ff" stroke-width="1" opacity="0.1"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ===== PENGERTIAN ===== -->
+  <section id="pengertian" class="py-32 relative">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="section-label font-mono text-xs text-cyan-electric mb-4 reveal">01 / PENGERTIAN</div>
+      <div class="flex flex-col lg:flex-row gap-16 items-start">
+        <div class="lg:w-1/2 reveal">
+          <h2 class="font-display text-section text-white mb-8 leading-none">
+            APA ITU<br/><span class="text-cyan-electric">TJKT?</span>
+          </h2>
+          <div class="accent-bar mb-8"></div>
+        </div>
+        <div class="lg:w-1/2 space-y-6 reveal-delay">
+          <p class="text-gray-300 text-base leading-relaxed">
+            <span class="text-white font-semibold">Teknik Jaringan Komputer dan Telekomunikasi (TJKT)</span> adalah 
+            program keahlian di SMK yang berfokus pada penguasaan teknologi jaringan komputer, sistem komunikasi data, 
+            dan infrastruktur telekomunikasi modern.
+          </p>
+          <p class="text-gray-400 text-base leading-relaxed">
+            Siswa TJKT dipersiapkan untuk merancang, membangun, mengelola, dan mengamankan jaringan komputer 
+            skala kecil hingga enterprise — dari WiFi rumahan hingga data center perusahaan multinasional.
+          </p>
+          <p class="text-gray-400 text-base leading-relaxed">
+            Jurusan ini merupakan evolusi dari jurusan <span class="text-cyan-glow font-mono text-sm">TKJ (Teknik Komputer Jaringan)</span> 
+            yang diperluas cakupannya oleh Kemendikbud untuk menyesuaikan dengan kebutuhan industri 4.0 dan era digital.
+          </p>
+          <div class="info-box font-mono text-sm">
+            <span class="text-amber-accent">$ </span>
+            <span class="text-gray-300">Kode Program Keahlian: </span>
+            <span class="text-cyan-electric">TI-TJKT</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MATA PELAJARAN ===== -->
+  <section id="mapel" class="py-32 relative bg-navy-900">
+    <div class="section-gradient-top"></div>
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="section-label font-mono text-xs text-cyan-electric mb-4 reveal">02 / MATA PELAJARAN PRODUKTIF</div>
+      <h2 class="font-display text-section text-white mb-4 leading-none reveal">
+        YANG AKAN<br/><span class="text-cyan-electric">KAMU PELAJARI</span>
+      </h2>
+      <p class="text-gray-400 mb-16 max-w-xl reveal">Materi pembelajaran dirancang untuk membekali siswa dengan kompetensi yang relevan dengan kebutuhan industri jaringan dan telekomunikasi.</p>
+
+      <div class="mapel-grid">
+        <!-- Card 1 -->
+        <div class="mapel-card reveal" data-delay="0">
+          <div class="mapel-icon">🔧</div>
+          <h3 class="font-display text-2xl text-white mb-2">DK (Dasar Kejuruan)</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">Fondasi utama sebelum masuk ke jaringan — mulai dari merakit PC, instalasi OS, hingga crimping kabel UTP. Di sini kamu belajar "ngoprek" hardware dari nol.</p>
+          <div class="mapel-tag">Foundation</div>
+        </div>
+        <!-- Card 2 -->
+        <div class="mapel-card reveal" data-delay="1">
+          <div class="mapel-icon">🌐</div>
+          <h3 class="font-display text-2xl text-white mb-2">ASJ (Administrasi Sistem Jaringan)</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">Belajar jadi "admin jaringan" — konfigurasi router, setting IP Address, dan mengelola traffic data. Ini skill inti yang wajib dikuasai setiap network engineer.</p>
+          <div class="mapel-tag">Advanced</div>
+        </div>
+        <!-- Card 3 -->
+        <div class="mapel-card reveal" data-delay="2">
+          <div class="mapel-icon">🖥️</div>
+          <h3 class="font-display text-2xl text-white mb-2">IF (Informatika)</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">Komputasi dasar & logika pemrograman — dari Microsoft Office untuk produktivitas, sampai Python untuk automasi tugas jaringan. Bekal penting di era digital.</p>
+          <div class="mapel-tag">Core</div>
+        </div>
+        <!-- Card 4 -->
+        <div class="mapel-card reveal" data-delay="3">
+          <div class="mapel-icon">🔒</div>
+          <h3 class="font-display text-2xl text-white mb-2">KJ (Keamanan Jaringan)</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">Lindungi jaringan dari ancaman — mulai dari firewall, filtering konten, sampai membatasi akses client. Skill yang bikin kamu jadi "satpam digital" jaringan.</p>
+          <div class="mapel-tag">Advanced</div>
+        </div>
+        <!-- Card 5 -->
+        <div class="mapel-card reveal" data-delay="4">
+          <div class="mapel-icon">📡</div>
+          <h3 class="font-display text-2xl text-white mb-2">TJKN (Teknologi Jaringan Kabel dan Nirkabel)</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">Kuasai infrastruktur fisik & nirkabel — dari crimping kabel UTP, splicing fiber optic, sampai konfigurasi PPPoE & VoIP. Fondasi infrastruktur telekomunikasi modern.</p>
+          <div class="mapel-tag">Advanced</div>
+        </div>
+        <!-- Card 6 -->
+        <div class="mapel-card reveal" data-delay="5">
+          <div class="mapel-icon">⚙️</div>
+          <h3 class="font-display text-2xl text-white mb-2">PKPJ (Pemasangan Konfigurasi Perangkat Jaringan)</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">Hands-on dengan MikroTik — konfigurasi bridging, hotspot, DHCP, firewall, DNS, dan IP Address. Ini yang bikin kamu siap kerja di ISP atau perusahaan IT.</p>
+          <div class="mapel-tag">Advanced</div>
+        </div>
+        <!-- Card 7 -->
+        <div class="mapel-card reveal" data-delay="6">
+          <div class="mapel-icon">📋</div>
+          <h3 class="font-display text-2xl text-white mb-2">PPJ (Perencanaan Pengalamatan Jaringan)</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">Rancang jaringan dari nol — belajar topologi, subnetting IP Address, dan routing dinamis menggunakan Cisco Packet Tracer. Skill desain jaringan enterprise.</p>
+          <div class="mapel-tag">Advanced</div>
+        </div>
+        <!-- Card 8 -->
+        <div class="mapel-card reveal" data-delay="7">
+          <div class="mapel-icon">🏗️</div>
+          <h3 class="font-display text-2xl text-white mb-2">Projek TJKT</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">Implementasi seluruh kompetensi yang telah dipelajari melalui proyek nyata seperti pembuatan chatbot, membuat blog, penjualan voucher jaringan, showcase sistem linux.</p>
+          <div class="mapel-tag">Practical</div>
+        </div>
+      </div>
+    </div>
+    <div class="section-gradient-bottom"></div>
+  </section>
+
+  <!-- ===== PELUANG KERJA ===== -->
+  <section id="peluang" class="py-32 relative">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="section-label font-mono text-xs text-cyan-electric mb-4 reveal">03 / PELUANG KERJA</div>
+      <h2 class="font-display text-section text-white mb-4 leading-none reveal">
+        KARIR YANG<br/><span class="text-amber-accent">MENANTI</span><span class="text-white"> KAMU</span>
+      </h2>
+      <p class="text-gray-400 mb-16 max-w-xl reveal">Lulusan TJKT diburu industri — dari startup hingga perusahaan Fortune 500.</p>
+
+      <div class="career-list reveal">
+        <div class="career-item" data-index="01">
+          <div class="career-num font-mono text-cyan-electric">01</div>
+          <div class="career-content">
+            <h3 class="font-display text-2xl text-white">Network Engineer</h3>
+            <p class="text-gray-400 text-sm">Merancang dan mengelola infrastruktur jaringan perusahaan</p>
+          </div>
+          <div class="career-salary text-right">
+            <span class="font-mono text-xs text-gray-500">Gaji Rata-rata</span>
+            <div class="font-display text-xl text-cyan-electric">Rp 8-25 Jt/bln</div>
+          </div>
+        </div>
+
+        <div class="career-item" data-index="02">
+          <div class="career-num font-mono text-cyan-electric">02</div>
+          <div class="career-content">
+            <h3 class="font-display text-2xl text-white">Cybersecurity Analyst</h3>
+            <p class="text-gray-400 text-sm">Melindungi sistem dan data dari ancaman siber</p>
+          </div>
+          <div class="career-salary text-right">
+            <span class="font-mono text-xs text-gray-500">Gaji Rata-rata</span>
+            <div class="font-display text-xl text-amber-accent">Rp 10-35 Jt/bln</div>
+          </div>
+        </div>
+
+        <div class="career-item" data-index="03">
+          <div class="career-num font-mono text-cyan-electric">03</div>
+          <div class="career-content">
+            <h3 class="font-display text-2xl text-white">System Administrator</h3>
+            <p class="text-gray-400 text-sm">Mengelola server, database, dan layanan IT perusahaan</p>
+          </div>
+          <div class="career-salary text-right">
+            <span class="font-mono text-xs text-gray-500">Gaji Rata-rata</span>
+            <div class="font-display text-xl text-cyan-electric">Rp 7-20 Jt/bln</div>
+          </div>
+        </div>
+
+        <div class="career-item" data-index="04">
+          <div class="career-num font-mono text-cyan-electric">04</div>
+          <div class="career-content">
+            <h3 class="font-display text-2xl text-white">Cloud Engineer</h3>
+            <p class="text-gray-400 text-sm">Membangun & mengelola infrastruktur cloud perusahaan</p>
+          </div>
+          <div class="career-salary text-right">
+            <span class="font-mono text-xs text-gray-500">Gaji Rata-rata</span>
+            <div class="font-display text-xl text-amber-accent">Rp 12-40 Jt/bln</div>
+          </div>
+        </div>
+
+        <div class="career-item" data-index="05">
+          <div class="career-num font-mono text-cyan-electric">05</div>
+          <div class="career-content">
+            <h3 class="font-display text-2xl text-white">Teknisi Telekomunikasi</h3>
+            <p class="text-gray-400 text-sm">Instalasi & pemeliharaan infrastruktur telkom (BTS, fiber optik)</p>
+          </div>
+          <div class="career-salary text-right">
+            <span class="font-mono text-xs text-gray-500">Gaji Rata-rata</span>
+            <div class="font-display text-xl text-cyan-electric">Rp 5-15 Jt/bln</div>
+          </div>
+        </div>
+
+        <div class="career-item" data-index="06">
+          <div class="career-num font-mono text-cyan-electric">06</div>
+          <div class="career-content">
+            <h3 class="font-display text-2xl text-white">IT Support Specialist</h3>
+            <p class="text-gray-400 text-sm">Helpdesk & troubleshooting masalah teknis IT perusahaan</p>
+          </div>
+          <div class="career-salary text-right">
+            <span class="font-mono text-xs text-gray-500">Gaji Rata-rata</span>
+            <div class="font-display text-xl text-cyan-electric">Rp 4-12 Jt/bln</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Wirausaha note -->
+      <div class="wirausaha-box reveal mt-12">
+        <div class="font-mono text-xs text-amber-accent mb-2">// BONUS PATH</div>
+        <h3 class="font-display text-3xl text-white mb-3">Wirausaha Teknologi</h3>
+        <p class="text-gray-400 text-sm leading-relaxed max-w-2xl">
+          Lulusan TJKT banyak yang membangun bisnis sendiri: jasa instalasi jaringan, warnet/game center, 
+          IT consultant, atau startup teknologi. Modal keahlian, modal minim.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TANTANGAN ===== -->
+  <section id="tantangan" class="py-32 bg-navy-900 relative">
+    <div class="section-gradient-top"></div>
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="section-label font-mono text-xs text-amber-accent mb-4 reveal">04 / TANTANGAN</div>
+      <h2 class="font-display text-section text-white mb-4 leading-none reveal">
+        SIAP<br/><span class="text-amber-accent">MENGHADAPI</span><br/><span class="text-white">INI?</span>
+      </h2>
+      <p class="text-gray-400 mb-16 max-w-xl reveal">Setiap jurusan punya tantangan. TJKT punya tantangannya sendiri — dan ini yang bikin kamu <em>tangguh</em>.</p>
+
+      <div class="challenge-grid reveal">
+        <div class="challenge-card">
+          <div class="challenge-icon text-red-400">⚡</div>
+          <h3 class="font-display text-xl text-white mb-2">Kurikulum yang Cepat Berubah</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">Teknologi jaringan berkembang sangat cepat. Kamu harus terus belajar mandiri di luar jam sekolah agar tidak tertinggal tren industri.</p>
+        </div>
+        <div class="challenge-card">
+          <div class="challenge-icon text-orange-400">🧠</div>
+          <h3 class="font-display text-xl text-white mb-2">Konsep yang Bersifat Abstrak</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">Protokol jaringan, subnetting, routing, dan kriptografi bisa terasa abstrak di awal. Butuh visualisasi dan banyak latihan praktek.</p>
+        </div>
+        <div class="challenge-card">
+          <div class="challenge-icon text-yellow-400">🔧</div>
+          <h3 class="font-display text-xl text-white mb-2">Butuh Fasilitas Memadai</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">Praktek ideal butuh perangkat Cisco, server fisik, dan lab jaringan. Tidak semua SMK punya fasilitas lengkap — kamu perlu kreatif belajar via simulator.</p>
+        </div>
+        <div class="challenge-card">
+          <div class="challenge-icon text-purple-400">🌏</div>
+          <h3 class="font-display text-xl text-white mb-2">Kompetisi Global yang Ketat</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">Industri IT sangat kompetitif. Sertifikasi internasional (CCNA, CompTIA, AWS) menjadi keharusan untuk bersaing di level nasional dan global.</p>
+        </div>
+        <div class="challenge-card">
+          <div class="challenge-icon text-blue-400">💤</div>
+          <h3 class="font-display text-xl text-white mb-2">Troubleshooting Bisa Terjadi Kapan Saja</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">Network engineer sering on-call 24/7. Jaringan bermasalah tengah malam? Kamu yang harus turun tangan. Stamina dan ketahanan mental penting.</p>
+        </div>
+        <div class="challenge-card">
+          <div class="challenge-icon text-green-400">📚</div>
+          <h3 class="font-display text-xl text-white mb-2">Bahasa Inggris Wajib Dikuasai</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">Dokumentasi teknis, forum komunitas, dan materi sertifikasi hampir semua dalam bahasa Inggris. Kemampuan membaca teknis sangat krusial.</p>
+        </div>
+      </div>
+    </div>
+    <div class="section-gradient-bottom"></div>
+  </section>
+
+  <!-- ===== FUN FACT ===== -->
+  <section id="funfact" class="py-32 relative">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="section-label font-mono text-xs text-cyan-electric mb-4 reveal">05 / FUN FACT</div>
+      <h2 class="font-display text-section text-white mb-16 leading-none reveal">
+        FAKTA<br/><span class="text-cyan-electric">SERU</span> <span class="text-white">TENTANG</span><br/>DUNIA <span class="text-amber-accent">JARINGAN</span>
+      </h2>
+
+      <div class="funfact-masonry reveal">
+        <div class="funfact-card tall">
+          <div class="funfact-num font-display text-8xl text-cyan-electric opacity-20">01</div>
+          <div class="funfact-content">
+            <div class="text-3xl mb-3">🌐</div>
+            <p class="font-display text-2xl text-white mb-3">Internet = Jaringan dari Jutaan Jaringan</p>
+            <p class="text-gray-400 text-sm leading-relaxed">Internet bukan satu jaringan tunggal — ini adalah kumpulan dari lebih dari 70.000 jaringan otonom yang saling terhubung melalui protokol BGP. Dan kamu bisa belajar cara kerjanya di TJKT!</p>
+          </div>
+        </div>
+
+        <div class="funfact-card">
+          <div class="funfact-num font-display text-6xl text-amber-accent opacity-20">02</div>
+          <div class="funfact-content">
+            <div class="text-3xl mb-3">⚡</div>
+            <p class="font-display text-xl text-white mb-2">Cahaya yang Membawa Data</p>
+            <p class="text-gray-400 text-sm">Fiber optik mengirimkan data dengan kecepatan mendekati cahaya — sekitar 200.000 km/detik. Kabel tembaga biasa sudah ketinggalan zaman!</p>
+          </div>
+        </div>
+
+        <div class="funfact-card">
+          <div class="funfact-num font-display text-6xl text-cyan-electric opacity-20">03</div>
+          <div class="funfact-content">
+            <div class="text-3xl mb-3">🏆</div>
+            <p class="font-display text-xl text-white mb-2">CCNA = Gaji Langsung Naik</p>
+            <p class="text-gray-400 text-sm">Pemegang sertifikasi CCNA (Cisco Certified Network Associate) rata-rata mendapat gaji 20-30% lebih tinggi dari teknisi tanpa sertifikasi.</p>
+          </div>
+        </div>
+
+        <div class="funfact-card wide">
+          <div class="funfact-num font-display text-6xl text-amber-accent opacity-20">04</div>
+          <div class="funfact-content flex items-center gap-8">
+            <div>
+              <div class="text-3xl mb-3">🔐</div>
+              <p class="font-display text-xl text-white mb-2">Hacker Etis Dibayar Mahal</p>
+              <p class="text-gray-400 text-sm leading-relaxed">Bug bounty hunter (hacker etis) bisa mendapatkan jutaan rupiah hanya dari menemukan satu celah keamanan di aplikasi perusahaan besar. Skill ini dimulai dari TJKT.</p>
+            </div>
+            <div class="funfact-big-stat text-center">
+              <div class="font-display text-5xl text-amber-accent">$1M+</div>
+              <div class="font-mono text-xs text-gray-400">Bug bounty tertinggi</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="funfact-card">
+          <div class="funfact-num font-display text-6xl text-cyan-electric opacity-20">05</div>
+          <div class="funfact-content">
+            <div class="text-3xl mb-3">📱</div>
+            <p class="font-display text-xl text-white mb-2">5G Bukan Sekedar Kecepatan</p>
+            <p class="text-gray-400 text-sm">5G bisa menghubungkan hingga 1 juta perangkat per km² — fondasi dari smart city dan industri 4.0 yang sedang dibangun Indonesia.</p>
+          </div>
+        </div>
+
+        <div class="funfact-card">
+          <div class="funfact-num font-display text-6xl text-amber-accent opacity-20">06</div>
+          <div class="funfact-content">
+            <div class="text-3xl mb-3">🚀</div>
+            <p class="font-display text-xl text-white mb-2">LKS Nasional & Internasional</p>
+            <p class="text-gray-400 text-sm">Siswa TJKT bisa berkompetisi di LKS (Lomba Kompetensi Siswa) bidang IT Network System Administration — tiket ke WorldSkills internasional!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MOTIVASI ===== -->
+  <section id="motivasi" class="py-40 relative overflow-hidden">
+    <div class="motivasi-bg"></div>
+    <div class="max-w-5xl mx-auto px-6 text-center relative z-10">
+      <div class="section-label font-mono text-xs text-cyan-electric mb-8 reveal">06 / MOTIVASI</div>
+      
+      <blockquote class="reveal">
+        <div class="quote-mark font-display text-cyan-electric opacity-20">"</div>
+        <p class="font-display text-quote text-white leading-tight mb-8">
+          SETIAP KABEL YANG KAU PASANG,<br/>
+          SETIAP PACKET YANG KAU TRACE,<br/>
+          <span class="text-cyan-electric">ADALAH FONDASI</span> DARI<br/>
+          DUNIA YANG LEBIH TERHUBUNG.
+        </p>
+        <div class="quote-mark font-display text-cyan-electric opacity-20 text-right">"</div>
+      </blockquote>
+
+      <div class="reveal mt-12">
+        <p class="text-gray-400 text-lg leading-relaxed max-w-3xl mx-auto mb-12">
+          Kamu bukan sekadar belajar jaringan. Kamu sedang belajar menjadi tulang punggung infrastruktur digital 
+          Indonesia. Di balik setiap aplikasi yang berjalan, setiap video yang di-streaming, setiap transaksi 
+          digital yang sukses — <span class="text-white font-semibold">ada seorang engineer jaringan</span> yang memastikan semuanya berjalan.
+        </p>
+        <p class="font-display text-3xl text-cyan-electric">Orang itu bisa jadi KAMU.</p>
+      </div>
+
+      <!-- CTA final -->
+      <div class="reveal mt-16 flex flex-col sm:flex-row gap-4 justify-center items-center">
+        <a href="#pengertian" class="btn-primary text-lg px-10 py-4">Mulai Perjalananmu →</a>
+      </div>
+
+      <!-- Terminal easter egg -->
+      <div class="terminal-box reveal mt-20 text-left max-w-lg mx-auto">
+        <div class="terminal-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="terminal-title font-mono text-xs">terminal — bash</span>
+        </div>
+        <div class="terminal-body font-mono text-sm" id="terminal-output">
+          <div class="text-gray-500">$ <span class="text-white">ping future.me</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="border-t border-white/5 py-12">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+      <div class="flex items-center gap-3">
+        <span class="font-display text-xl text-cyan-electric">TJKT</span>
+        <span class="text-gray-600 font-mono text-xs">SMKN 3 Banjarmasin</span>
+      </div>
+      <p class="text-gray-600 font-mono text-xs">// Masa depan digital ada di tanganmu</p>
+      <p class="text-gray-700 font-mono text-xs">2026 · Teknik Jaringan Komputer & Telekomunikasi</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
